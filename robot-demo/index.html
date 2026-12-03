@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#101827">
-<title>GWS Robot — Prototype v0.2</title>
+<title>GWS Robot - by Global Web System | Prototype v0.3</title>
 <style>
 :root{--bg:#0b1020;--panel:#131d31;--line:#263650;--cyan:#68e1fd;--orange:#ff9c55;--text:#f4f7ff;--muted:#aab7cf}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% 0,#1b3150 0,#0b1020 58%);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
-main{max-width:960px;margin:auto;padding:22px}.top{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border-radius:15px;background:linear-gradient(135deg,var(--cyan),#8b7cff);display:grid;place-items:center;color:#08111e;font-size:24px;font-weight:900}.top h1{font-size:clamp(22px,4vw,32px);margin:0}.top p{margin:2px 0;color:var(--muted);font-size:14px}
+main{max-width:960px;margin:auto;padding:22px}.top{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border-radius:15px;background:linear-gradient(135deg,var(--cyan),#8b7cff);display:grid;place-items:center;color:#08111e;font-size:20px;font-weight:900}.top h1{font-size:clamp(22px,4vw,32px);margin:0}.top p{margin:2px 0;color:var(--muted);font-size:14px}
 .layout{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}.panel{background:rgba(19,29,49,.88);border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:0 18px 60px #0002}
 .stage{min-height:400px;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;position:relative;background:radial-gradient(ellipse at 50% 70%,#243b5c 0,#111a2c 52%,#101827 100%)}
 .stage:after{content:"";position:absolute;width:190px;height:18px;bottom:44px;border-radius:50%;background:#020711;filter:blur(9px);opacity:.8}
@@ -40,7 +40,7 @@ button{cursor:pointer;border:0;border-radius:12px;padding:11px 14px;background:v
 </head>
 <body>
 <main>
-<header class="top"><div class="logo">U</div><div><h1>GWS Robot- By Global Web System</h1><p>Your first animated + voice assistant prototype</p></div></header>
+<header class="top"><div class="logo">G</div><div><h1>GWS Robot - by Global Web System</h1><p>Your first animated + voice assistant prototype | By Global Web System • 195 Countries History</p></div></header>
 <div class="layout">
 <section class="panel stage" aria-label="Animated robot preview">
   <div class="robot" id="robot">
@@ -50,19 +50,19 @@ button{cursor:pointer;border:0;border-radius:12px;padding:11px 14px;background:v
     <div class="arm left"></div><div class="arm right"></div>
     <div class="leg left"></div><div class="leg right"></div><div class="foot left"></div><div class="foot right"></div>
   </div>
-  <div class="caption">GWS-01 • animated demo</div>
+  <div class="caption">GWS-01 • by Global Web System • animated demo</div>
 </section>
 <section class="panel">
   <h2>Talk to your robot</h2><div class="status" id="status">● Ready — try a message</div>
-  <div class="chat" id="chat" aria-live="polite"><p class="msg"><b>GWS:</b> Namaste! Main Global Web System ka demo robot hoon. Aap type karke ya microphone se baat kar sakte hain.</p></div>
-  <div class="inputrow"><input id="prompt" placeholder="Ask me something…" autocomplete="off" maxlength="1000" aria-label="Ask your robot something"><button id="send">Send</button></div>
+  <div class="chat" id="chat" aria-live="polite"><p class="msg"><b>GWS:</b> Namaste! Main Global Web System ka demo robot hoon. Aap mujhse 195 country ka history puch sakte ho, jaise - India ka history batao.</p></div>
+  <div class="inputrow"><input id="prompt" placeholder="Try: India ka history batao…" autocomplete="off" maxlength="1000" aria-label="Ask your robot something"><button id="send">Send</button></div>
   <div class="controls" style="margin-top:9px"><button id="mic" class="secondary">🎙 Start voice</button><button id="stop" class="secondary">🔇 Stop speaking</button><button id="clear" class="secondary">Clear chat</button></div>
-  <div class="quick"><button class="secondary" data-msg="Introduce yourself">Introduce</button><button class="secondary" data-msg="Tell me a joke">Joke</button><button class="secondary" data-msg="What can you do?">Capabilities</button><button class="secondary" data-msg="Wave hello">Wave hello</button></div>
+  <div class="quick"><button class="secondary" data-msg="Introduce yourself">Introduce</button><button class="secondary" data-msg="Tell me a joke">Joke</button><button class="secondary" data-msg="What can you do?">Capabilities</button><button class="secondary" data-msg="Wave hello">Wave hello</button><button class="secondary" data-msg="India ka history batao">🇮🇳 India History</button><button class="secondary" data-msg="Japan ka history batao">🇯🇵 Japan History</button></div>
   <p class="small">Voice recognition support depends on your browser and internet connection. Best tried in Chrome.</p>
 </section>
 </div>
-<div class="note"><b>Prototype note:</b> This is a free local demo with scripted replies, not a full AI model yet. A real AI API may cost money and its secret key must never be placed in public HTML. Physical movement needs hardware (controller, motors, battery and sensors), so with ₹0 we’ll simulate it first.</div>
-<p class="small">GWS-01 • Prototype v0.2 • Original v0.1 design preserved</p>
+<div class="note"><b>Prototype note:</b> This is a free local demo with scripted replies + Wikipedia live history, not a full AI model yet. A real AI API may cost money and its secret key must never be placed in public HTML. Physical movement needs hardware (controller, motors, battery and sensors), so with ₹0 we’ll simulate it first.</div>
+<p class="small">Global Web System • Prototype v0.3 • 195 Countries Enabled • Original v0.1 design preserved</p>
 </main>
 <script>
 const $ = id => document.getElementById(id);
@@ -75,17 +75,86 @@ function addMessage(who, text){
  chat.scrollTop=chat.scrollHeight;
 }
 function speak(text){if(!('speechSynthesis' in window)){status.textContent='Speech output not supported in this browser';return;}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='hi-IN';u.rate=1;u.onstart=()=>robot.classList.add('talking');u.onend=()=>robot.classList.remove('talking');speechSynthesis.speak(u);}
-function replyFor(raw){const q=raw.toLowerCase();
- if(q.includes('introduce')||q.includes('who are you')||q.includes('yourself'))return 'Namaste! Main GWS-01 hoon, Global Web System ka first robot prototype. Abhi main demo mode mein hoon.';
- if(q.includes('joke'))return 'Robot ne chai kyun nahi pi? Kyunki uska system pehle se hi brew mode mein tha!';
- if(q.includes('what can you do')||q.includes('capabilities')||q.includes('help'))return 'Main abhi simple questions ka demo jawab de sakta hoon, bolkar reply kar sakta hoon, aur animation dikha sakta hoon. Next step mein real AI aur hardware add kar sakte hain.';
- if(q.includes('wave')||q.includes('hello')||q.includes('namaste')){robot.classList.remove('wave');void robot.offsetWidth;robot.classList.add('wave');return 'Namaste! AI Udaan ki taraf se hello!';}
- if(q.includes('time'))return 'Aapke device par current time '+new Date().toLocaleTimeString()+ ' hai.';
- if(q.includes('ai udaan'))return 'Global Web System ka goal useful AI products banana hai. Yeh robot us vision ka ek chhota prototype hai.';
- if(q.includes('thank'))return 'Aapka swagat hai! Chaliye AI Udaan robot ko step by step improve karte hain.';
- return 'Achha sawaal! Main abhi scripted demo mode mein hoon, isliye mere paas full AI knowledge nahi hai. Real AI brain jodne ke liye baad mein secure backend aur AI model/API chahiye hoga.';
+
+// ==== 195 COUNTRIES DATA ====
+const COUNTRIES = ["afghanistan","albania","algeria","andorra","angola","antigua","argentina","armenia","australia","austria","azerbaijan","bahamas","bahrain","bangladesh","barbados","belarus","belgium","belize","benin","bhutan","bolivia","bosnia","botswana","brazil","brunei","bulgaria","burkina faso","burundi","cambodia","cameroon","canada","cape verde","central african republic","chad","chile","china","colombia","comoros","congo","costa rica","croatia","cuba","cyprus","czech","denmark","djibouti","dominica","dominican republic","ecuador","egypt","el salvador","equatorial guinea","eritrea","estonia","eswatini","ethiopia","fiji","finland","france","gabon","gambia","georgia","germany","ghana","greece","grenada","guatemala","guinea","guyana","haiti","honduras","hungary","iceland","india","indonesia","iran","iraq","ireland","israel","italy","jamaica","japan","jordan","kazakhstan","kenya","kiribati","korea","north korea","south korea","kosovo","kuwait","kyrgyzstan","laos","latvia","lebanon","lesotho","liberia","libya","liechtenstein","lithuania","luxembourg","madagascar","malawi","malaysia","maldives","mali","malta","mauritania","mauritius","mexico","moldova","monaco","mongolia","montenegro","morocco","mozambique","myanmar","namibia","nauru","nepal","netherlands","new zealand","nicaragua","niger","nigeria","norway","oman","pakistan","palau","palestine","panama","papua new guinea","paraguay","peru","philippines","poland","portugal","qatar","romania","russia","rwanda","saint lucia","samoa","san marino","saudi arabia","senegal","serbia","seychelles","sierra leone","singapore","slovakia","slovenia","solomon islands","somalia","south africa","south sudan","spain","sri lanka","sudan","suriname","sweden","switzerland","syria","taiwan","tajikistan","tanzania","thailand","togo","tonga","trinidad","tunisia","turkey","turkmenistan","tuvalu","uganda","ukraine","uae","emirates","dubai","uk","england","usa","america","uruguay","uzbekistan","vanuatu","vatican","venezuela","vietnam","yemen","zambia","zimbabwe","geneva"];
+
+// Offline backup - bina internet ke bhi kaam karega
+const LOCAL_HISTORY = {
+  "india": "India ka itihas 5000 saal purana hai. Indus Valley Civilization se lekar Maurya, Mughal aur British kaal tak. 15 August 1947 ko India aazad hua. India ko duniya ka sabse bada loktantra kaha jata hai.",
+  "japan": "Japan ka itihas samurai aur shogun ke kaal se shuru hota hai. 1868 me Meiji Restoration ke baad Japan modern bana. Dusri Vishwa Yuddh ke baad Japan ne technology me duniya me naam kamaya.",
+  "usa": "America ka itihas 1776 me aazadi se shuru hota hai. 13 colonies ne Britain se aazadi li. Aaj America duniya ki sabse badi economy hai.",
+  "france": "France ka itihas French Revolution 1789 se duniya bhar me mashhoor hai. Eiffel Tower aur Napoleon ke liye jana jata hai.",
+  "china": "China duniya ki sabse purani civilization me se ek hai, 4000 saal purani. Great Wall aur paper, printing ka janm yahi hua.",
+  "egypt": "Egypt ka itihas Pyramids aur Pharaohs ke liye mashhoor hai, 3000 BC se purana. Nile nadi ke kinare civilization badi.",
+  "germany": "Germany ka itihas Holy Roman Empire se lekar Berlin Wall tak bahut rich hai. Aaj ye Europe ki sabse strong economy hai.",
+  "uk": "United Kingdom ka itihas British Empire ka hai, jisme kabhi duniya ke 25 percent hisse par raaj tha. London iska capital hai.",
+  "russia": "Russia duniya ka sabse bada desh hai. Iska itihas Czars se lekar Soviet Union aur aaj ke modern Russia tak faila hai.",
+  "australia": "Australia ka itihas Aboriginal logon se 65000 saal purana hai. 1788 me British ne yaha colony banayi.",
+  "nepal": "Nepal Himalaya ki god me basa desh hai, Mount Everest yahi hai. Kabhi kisi ka gulam nahi raha, iska rich culture hai.",
+  "pakistan": "Pakistan 14 August 1947 ko India se alag hokar bana. Iska itihas Indus Valley se juda hai."
+};
+
+async function getCountryHistory(country){
+  // Pehle local data check karo - fast
+  if(LOCAL_HISTORY[country]){
+    // Fir bhi Wikipedia se fresh try karo, nahi mila to local de do
+    try{
+      const res = await fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(country)}`);
+      const data = await res.json();
+      if(data.extract){
+        let short = data.extract.split('. ').slice(0,3).join('. ') + '.';
+        return short;
+      }
+    }catch(e){}
+    return LOCAL_HISTORY[country];
+  }
+  try{
+    status.textContent = '● '+country+' ka history la raha hoon...';
+    const res = await fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(country)}`);
+    const data = await res.json();
+    if(data.extract){
+      let short = data.extract.split('. ').slice(0,3).join('. ') + '.';
+      return short;
+    }
+  }catch(e){}
+  return null;
 }
-function send(text){const value=(text??$('prompt').value).trim();if(!value)return;$('prompt').value='';addMessage('You',value);const answer=replyFor(value);setTimeout(()=>{addMessage('Udaan',answer);speak(answer);status.textContent='● Replied in demo mode';},250);}
+
+function replyFor(raw){const q=raw.toLowerCase();
+ if(q.includes('introduce')||q.includes('who are you')||q.includes('yourself'))return 'Namaste! Main GWS-01 hoon, Global Web System ka first robot prototype. Abhi main demo mode mein hoon. Mujhse 195 country ka history puch sakte ho!';
+ if(q.includes('joke'))return 'Robot ne chai kyun nahi pi? Kyunki uska system pehle se hi brew mode mein tha!';
+ if(q.includes('what can you do')||q.includes('capabilities')||q.includes('help'))return 'Main 195 deshon ka history bata sakta hoon, bolkar reply kar sakta hoon, aur animation dikha sakta hoon. Try karo - India ka history batao.';
+ if(q.includes('wave')||q.includes('hello')||q.includes('namaste')){robot.classList.remove('wave');void robot.offsetWidth;robot.classList.add('wave');return 'Namaste! Global Web System ki taraf se hello!';}
+ if(q.includes('time'))return 'Aapke device par current time '+new Date().toLocaleTimeString()+ ' hai.';
+ if(q.includes('global web system')||q.includes('gws'))return 'Global Web System ka goal useful AI products banana hai. Yeh robot us vision ka ek chhota prototype hai. Isme 195 country ka history hai.';
+ if(q.includes('thank'))return 'Aapka swagat hai! Chaliye Global Web System robot ko step by step improve karte hain.';
+ if(q.includes('195')||q.includes('country')||q.includes('desh'))return 'Mere paas duniya ke 195 deshon ka history hai. Kisi bhi desh ka naam lo, jaise India, Japan, France - main history bol ke bata dunga.';
+ return 'Achha sawaal! Try karo - India ka history batao, ya kisi bhi country ka naam bolo. Main Wikipedia se live history la ke suna dunga.';
+}
+async function send(text){
+  const value=(text??$('prompt').value).trim();if(!value)return;
+  $('prompt').value='';addMessage('You',value);
+  const q=value.toLowerCase();
+  // Country detection
+  if(q.includes('history')||q.includes('itihas')||q.includes('bare me')||q.includes('about')||q.includes('kahan')||q.includes('kaun')){
+    for(let c of COUNTRIES){
+      if(q.includes(c)){
+        status.textContent='● '+c+' ka history la raha hoon...';
+        let hist = await getCountryHistory(c);
+        if(hist){
+          let finalAns = c.charAt(0).toUpperCase()+c.slice(1) + ' ka history: ' + hist;
+          addMessage('GWS', finalAns); speak(finalAns); status.textContent='● Replied - 195 Countries Mode'; return;
+        }
+      }
+    }
+  }
+  // Agar sirf country naam bola to bhi history de do
+  for(let c of COUNTRIES){ if(q.trim()===c){ let hist=await getCountryHistory(c); if(hist){ let fa=c.toUpperCase()+' ka history: '+hist; addMessage('GWS',fa); speak(fa); return; } } }
+
+  const answer=replyFor(value);
+  setTimeout(()=>{addMessage('GWS',answer);speak(answer);status.textContent='● Replied in demo mode';},250);
+}
 $('send').addEventListener('click',()=>send());$('prompt').addEventListener('keydown',e=>{if(e.key==='Enter')send();});
 document.querySelectorAll('[data-msg]').forEach(b=>b.addEventListener('click',()=>send(b.dataset.msg)));
 $('stop').addEventListener('click',()=>{if('speechSynthesis'in window)speechSynthesis.cancel();robot.classList.remove('talking');status.textContent='● Speech stopped';});
@@ -93,7 +162,7 @@ $('clear').addEventListener('click',()=>{
  if('speechSynthesis'in window)speechSynthesis.cancel();
  robot.classList.remove('talking','wave');
  chat.replaceChildren();
- addMessage('GWS','Chat cleared. Namaste! Main Global Web System ka demo robot hoon. Aap type karke ya microphone se baat kar sakte hain.');
+ addMessage('GWS','Chat cleared. Namaste! Main Global Web System ka demo robot hoon. Mujhse 195 country ka history puch sakte ho.');
  status.textContent='● Chat cleared — demo mode';
 });
 const SpeechRecognition=window.SpeechRecognition||window.webkitSpeechRecognition;let recognition;
@@ -102,4 +171,3 @@ $('mic').addEventListener('click',()=>{if(!recognition){status.textContent='Spee
 </script>
 </body>
 </html>
-
