@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html><head><title>Diwakar Choubey - AI Agent Store | 2000+ Agents</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>body{font-family:Arial;margin:0;background:#F9FAFB}header{background:#111827;color:#fff;padding:15px 20px;display:flex;justify-content:space-between}header span{color:#34D399}.search{text-align:center;padding:20px;background:#fff}.search input{width:70%;max-width:500px;padding:12px;border-radius:8px;border:1px solid #ccc}.search button{padding:12px 20px;background:#1E40AF;color:#fff;border:none;border-radius:8px}.cats{text-align:center;padding:10px}.cats button{padding:8px 10px;margin:3px;border:none;border-radius:20px;background:#1E40AF;color:#fff;cursor:pointer;font-size:12px}.grid{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;padding:15px}.card{background:#fff;width:250px;padding:15px;border-radius:12px;box-shadow:0 2px 8px #ddd;text-align:center}.hire{display:block;margin-top:8px;background:#16A34A;color:#fff;padding:9px;text-decoration:none;border-radius:8px;font-weight:bold}footer{background:#111827;color:#E5E7EB;padding:30px;text-align:center}</style>
+</head><body>
+<header><b>Diwakar Choubey <span>| AI AGENT STORE - 2000+</span></b><span>+91 9939465825</span></header>
+<div class="search"><h1>2000+ AI Agents - Har Kaam Ke Liye Ek Agent</h1>
+<input id="searchBox" onkeyup="filterAgents()" placeholder="Search - Doctor, Teacher, Sales, Farmer...">
+<button onclick="filterAgents()">Search</button><p id="count"></p></div>
+<div class="cats" id="cats"></div><div class="grid" id="grid"></div>
+<script>
+let sectors=[
+{cat:"Business & Sales",base:["Sales","Marketing","Billing","GST","HR Hiring","Accountant","Customer Support","Stock","Business Idea","Shop Management"]},
+{cat:"Education",base:["Maths Teacher","English Teacher","Science Teacher","UPSC Coach","SSC Coach","Coding Teacher","Exam Checker","Homework Helper","Spoken Hindi","School Management"]},
+{cat:"Healthcare",base:["Doctor Helper","Diet Plan","Yoga","Medicine Reminder","Baby Care","Hospital Booking","Report Reader","Mental Health","Fitness","Eye Test"]},
+{cat:"Farming & Village",base:["Fasal Daam","Mausam","Khaad Guide","Pashu Doctor","Sarkari Yojana","Kisan Loan","Beej Guide","Khet Hisab","Mandi Guide","Tractor Guide"]},
+{cat:"Technology",base:["Website Builder","App Builder","Bug Fix","Data Analyst","Cyber Security","AI Photo","Logo Maker","SEO","Database","Cloud"]},
+{cat:"Content",base:["Reels Maker","YouTube Script","Thumbnail","Caption","Voiceover","Meme","Blog Writer","Podcast","Hashtag","Video Editor"]},
+{cat:"Daily Life",base:["Cook Recipe","Travel Plan","Shopping","Marriage Plan","Birthday Plan","Home Repair","Baby Name","Horoscope","Train Ticket","Hotel Booking"]},
+{cat:"Job & Career",base:["Resume Maker","Interview Practice","Freelancing","Visa Guide","Career Counselor","LinkedIn","Govt Job","Salary Guide","Work From Home","Business Loan"]},
+{cat:"Legal & Govt",base:["Aadhar","PAN Card","Ration Card","Property Paper","Court Paper","Driving License","Passport","Voter Card","Birth Certificate","Caste Certificate"]},
+{cat:"Finance & Crypto",base:["Stock Market","Mutual Fund","Loan Guide","Crypto","Budget Planner","EMI","Insurance","Tax","Saving","UPI Helper"]},
+{cat:"Real Estate",base:["Plot Search","Flat Rent","Home Loan","Property Price","Land Paper","Broker","Interior Design","Vastu","Construction Cost","Registry Guide"]},
+{cat:"Transport",base:["Truck Booking","Cab Booking","Courier","Delivery Boy","Bus Ticket","Flight Ticket","Petrol Price","Driving Job","Vehicle Insurance","Road Permit"]},
+{cat:"Sports",base:["Cricket Coach","Football Coach","Gym Trainer","Diet Coach","Yoga Coach","Match Score","Sports News","Running Plan","Weight Loss","Meditation"]},
+{cat:"Entertainment",base:["Movie Guide","Music Maker","Game Guide","Jokes","Story Teller","Astrology","Celebrity News","TV Show Guide","Comedy Writer","Song Lyrics"]},
+{cat:"Religion",base:["Puja Guide","Mandir Darshan","Vrat Katha","Bhajan","Hawan Guide","Festival Plan","Pandit Booking","Aarti Lyrics","Ramayan Guide","Gita Guide"]},
+{cat:"Kids",base:["Kids Story","Kids Rhymes","Kids Homework","Parenting Tips","Kids Drawing","Kids Games","School Admission","Kids Health","Kids Safety","Kids English"]},
+{cat:"Women & Beauty",base:["Beauty Tips","Mehndi Design","Hair Care","Skin Care","Saree Style","Cooking Tips","Women Health","Women Job","Women Safety","Boutique Guide"]},
+{cat:"Automobile",base:["Car Service","Bike Repair","Car Price","Bike Price","Driving School","Car Insurance","Petrol Pump","Car Wash","Spare Parts","RTO Guide"]},
+{cat:"E-Commerce",base:["Best Deal Finder","Price Compare","Online Shopping","Return Helper","Coupon Finder","Fashion Guide","Mobile Guide","Laptop Guide","Gift Finder","Grocery List"]},
+{cat:"Environment",base:["Solar Panel","Electric Bill Saver","Water Saving","Tree Planting","Pollution Guide","Weather Alert","Recycling","Electric Vehicle","Inverter Guide","Green Business"]}
+];
+let agents=[],idNum=1;sectors.forEach(s=>{for(let i=0;i<100;i++){agents.push({id:"AG-"+String(idNum).padStart(4,"0"),name:s.base[i%10]+" Agent",cat:s.cat,work:s.base[i%10]+" ka kaam karta hai - "+s.cat,price:(idNum%5==0?"Free":idNum%3==0?"₹99":"₹499")});idNum++;}});
+let cur="All";function render(list){document.getElementById("count").innerText="Showing "+list.length+" Agents | Total 2000 | AG-0001 to AG-2000";document.getElementById("grid").innerHTML=list.slice(0,200).map(a=>`<div class="card"><small>${a.id} | ${a.cat}</small><h3>🤖 ${a.name}</h3><p>${a.work}</p><b>${a.price} / Month</b><a class="hire" href="https://wa.me/919939465825?text=Hi, Mujhe ${a.name} (${a.id}) hire karna hai" target="_blank">Hire Now - WhatsApp</a></div>`).join("");}
+function filterAgents(){let q=document.getElementById("searchBox").value.toLowerCase();let f=agents.filter(a=>(a.name+a.work+a.cat+a.id).toLowerCase().includes(q));if(cur!="All")f=f.filter(a=>a.cat==cur);render(f);}
+function filterCat(c){cur=c;document.getElementById("searchBox").value="";render(agents.filter(a=>a.cat==c));}
+document.getElementById("cats").innerHTML=`<button onclick="cur='All';render(agents)">All 2000+</button>`+sectors.map(s=>`<button onclick="filterCat('${s.cat}')">${s.cat} (100)</button>`).join("");render(agents);
+</script>
+<footer><h3>PHONE AI ASSESSMENT</h3><p>Call to discuss where AI could save time</p><h2>+91 9939465825</h2><p>© 2026 Diwakar Choubey. All rights reserved. | 2000+ AI Agents</p><a href="../index.html" style="color:#34D399;">⬅ Back to Global Web System</a></footer>
+</body></html>
