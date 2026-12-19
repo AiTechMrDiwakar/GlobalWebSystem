@@ -191,9 +191,9 @@ async function getCountryHistory(country){
 }
 
 function replyFor(raw){const q=raw.toLowerCase();
- if(q.includes('introduce')||q.includes('who are you')||q.includes('yourself'))return 'Namaste! Main GWS-01 hoon, Global Web System ka first robot prototype. Mujhse 195 country ka history puch sakte ho, har desh ka usi ki bhasha me!';
- if(q.includes('joke'))return 'Robot ne chai kyun nahi pi? Kyunki uska system pehle se hi brew mode mein tha!';
- if(q.includes('what can you do')||q.includes('capabilities')||q.includes('help'))return 'Main 195 deshon ka history unki apni bhasha me bata sakta hoon, bolkar reply kar sakta hoon, aur animation dikha sakta hoon. Try karo - Japan ka history batao.';
+ if(q.includes('introduce')||q.includes('who are you')||q.includes('yourself'))return 'नमस्ते! मैं GWS-01 हूँ, Global Web System का पहला रोबोट प्रोटोटाइप। मुझसे 195 देशों का इतिहास पूछ सकते हो, हर देश का उसी की भाषा में!';
+ if(q.includes('joke'))return 'रोबोट ने चाय कियु नहीं पी🤖☕? रोबोट ने चाय इसलिए नहीं पी क्योंकि उसे डर था कि कहीं उसका मदरबोर्ड "अदरक वाली चाय" पीकर शॉर्ट-सर्किट न हो जाए! 🤖☕';
+ if(q.includes('what can you do')||q.includes('capabilities')||q.includes('help'))return '  मैं 195 देशों का इतिहास उनकी अपनी भाषा में बता सकता हूँ, बोलकर जवाब दे सकता हूँ, और एनिमेशन दिखा सकता हूँ। कोशिश करो - जापान का इतिहास बताओ।';
  if(q.includes('wave')||q.includes('hello')||q.includes('namaste')){robot.classList.remove('wave');void robot.offsetWidth;robot.classList.add('wave');return 'Namaste! Global Web System ki taraf se hello!';}
  if(q.includes('time'))return 'Aapke device par current time '+new Date().toLocaleTimeString()+ ' hai.';
  if(q.includes('global web system')||q.includes('gws'))return 'Global Web System ka goal useful AI products banana hai. Yeh robot us vision ka ek chhota prototype hai.';
