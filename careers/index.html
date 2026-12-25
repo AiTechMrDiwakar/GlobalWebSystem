@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GWS Aavika Careers Portal</title>
+  <meta name="description" content="Explore internships and career opportunities at Global Web System.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="./"><span class="brand-mark">G</span><span><b>GWS</b><small>AAVIKA CAREERS</small></span></a>
+  <nav><a href="#opportunities">Opportunities</a><a href="#about">About</a><button id="loginNav" class="btn btn-outline">Login</button></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">GLOBAL WEB SYSTEM · CAREERS</span>
+      <h1>Start your journey.<br><em>Build what’s next.</em></h1>
+      <p>Learn by doing, work with a growing technology team, and build practical skills through GWS internship opportunities.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#opportunities">Explore internships</a><button class="btn btn-light" id="createAccountTop">Create your profile</button></div>
+      <div class="trust-line"><span>● Remote opportunities</span><span>● Practical projects</span><span>● Guided learning</span></div>
+    </div>
+    <div class="hero-card"><div class="orb"></div><div class="mini-label">YOUR NEXT CHAPTER</div><div class="big-number">01<span>/ CAREER</span></div><p>Curiosity is your first qualification.</p><div class="progress"><i></i></div><small>Discover · Apply · Learn · Grow</small></div>
+  </section>
+  <section class="stats"><div><b>01</b><span>Explore roles</span></div><div><b>02</b><span>Apply online</span></div><div><b>03</b><span>Track your journey</span></div><div><b>04</b><span>Grow with GWS</span></div></section>
+  <section id="opportunities" class="section">
+    <div class="section-head"><div><span class="eyebrow">FIND YOUR PLACE</span><h2>Open opportunities</h2></div><p>Choose a role that matches your interests and current skills.</p></div>
+    <div id="jobs" class="job-grid"><div class="empty">Connect the portal database to publish live openings.</div></div>
+  </section>
+  <section id="about" class="about">
+    <div><span class="eyebrow">ABOUT THE PROGRAM</span><h2>Learn through real work.</h2></div>
+    <p>GWS Aavika Careers is the recruitment and internship portal of Global Web System. Our program focuses on structured learning, practical assignments, feedback and professional development. Selection, duration, stipend (if any), working hours and other terms will be communicated clearly in the official offer.</p>
+  </section>
+  <section class="cta"><div><span class="eyebrow">READY TO BEGIN?</span><h2>Your skills can grow here.</h2><p>Create a profile to apply and follow your application status.</p></div><button class="btn btn-primary" id="createAccountBottom">Join the talent community</button></section>
+</main>
+<footer><b>GLOBAL WEB SYSTEM (GWS)</b><span>IT & Software Solutions · AI & Automation · Technology</span><a href="https://aitechmrdiwakar.github.io/GlobalWebSystem/">Company website</a><small>© <span id="year"></span> Global Web System. All rights reserved.</small></footer>
+
+<div class="modal hidden" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+ <div class="modal-panel">
+  <button class="close" id="closeModal" aria-label="Close">×</button>
+  <span class="eyebrow">GWS AAVIKA CAREERS</span><h2 id="authTitle">Welcome back</h2><p id="authHint">Sign in to your portal account.</p>
+  <div class="tabs"><button class="tab active" id="signInTab">Login</button><button class="tab" id="signUpTab">Create account</button></div>
+  <form id="authForm">
+   <label id="nameWrap" class="hidden">Full name<input id="fullName" autocomplete="name"></label>
+   <label>Email address<input id="email" type="email" autocomplete="email" required></label>
+   <label>Password<input id="password" type="password" minlength="8" autocomplete="current-password" required></label>
+   <button class="btn btn-primary full" id="authSubmit">Login</button>
+  </form>
+  <div id="authMessage" class="message" aria-live="polite"></div>
+  <div class="admin-note">Admin access is granted by the GWS founder after account creation. Do not create a second account for admin access.</div>
+ </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
